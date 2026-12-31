@@ -1,0 +1,2 @@
+google.com, pub-4260297514532347, DIRECT, f08c47fec0942fa0
+# Unity Ads line will be added here once the Unity publisher ID exists (format: unity.com, <publisher-id>, DIRECT, 07860a4da76c1bf4)
